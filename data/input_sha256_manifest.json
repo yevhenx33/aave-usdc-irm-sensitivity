@@ -1,0 +1,7 @@
+{
+  "data/base/usdc_hf_sorted_envio_reconstruction_2026-04-23.csv": "c7679a65190c7ab3bc3cee99d0b4ca8c3d9000d23301057b7e19409752fe388c",
+  "data/base/usdc_hf_sorted_envio_reconstruction_2026-04-23.meta.json": "0c086d45da5445445f20dc8d3ba4d71eebca9da8074549f96ac3baac6783401d",
+  "data/derived/usdc_irm_sensitivity_projection_2026-04-23.csv": "e7a028e6db845fdb4aa163ba543149e966a6f0dae99ae6e1c120b11bfe24db27",
+  "data/derived/usdc_irm_sensitivity_summary_2026-04-23.json": "ed313558ca46c4ede0ae7ec987f64e479132cac2e3bbf7a6f38000c6e377dec2",
+  "data/derived/usdc_irm_balanced_sweep_2026-04-23.csv": "ef87c3833ac788e24519f3e3733d537a2f37b3f78dc526710b6f7741bff8efd4"
+}

@@ -1,0 +1,6 @@
+scenario,users_liq_7d,debt_liq_7d_usd,users_liq_30d,debt_liq_30d_usd
+Current observed APR,0,0.0,1,903834.09707368
+Interim @ current util,0,0.0,3,61288618.17771274
+Target @ current util,0,0.0,3,61288618.17771274
+Interim @ 99.87% util,0,0.0,3,61288618.17771274
+Target @ 99.87% util,1,903834.09707368,5,70142037.71506988

@@ -1,0 +1,16 @@
+{
+  "snapshot_id": "2026-04-23",
+  "snapshot_timestamp_utc": "2026-04-23 07:00:00",
+  "paths": {
+    "base_csv": "data/base/usdc_hf_sorted_envio_reconstruction_2026-04-23.csv",
+    "base_meta_json": "data/base/usdc_hf_sorted_envio_reconstruction_2026-04-23.meta.json",
+    "projection_csv": "data/derived/usdc_irm_sensitivity_projection_2026-04-23.csv",
+    "summary_json": "data/derived/usdc_irm_sensitivity_summary_2026-04-23.json",
+    "balanced_sweep_csv": "data/derived/usdc_irm_balanced_sweep_2026-04-23.csv"
+  },
+  "constants": {
+    "largest_address": "0x0591926d5d3b9cc48ae6efb8db68025ddc3adfa5",
+    "material_threshold_usd": 100000,
+    "top30_threshold_usd": 10000
+  }
+}

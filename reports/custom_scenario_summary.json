@@ -1,0 +1,106 @@
+{
+  "inputs": {
+    "s2": 0.32,
+    "u_opt": 0.87,
+    "s1": 0.035,
+    "base_rate": 0.0,
+    "utilization_used": 0.980628279249048,
+    "other_apr_used": 0.07501659684262761,
+    "material_threshold": 100000.0,
+    "source_summary": "data/derived/usdc_irm_sensitivity_summary_2026-04-23.json",
+    "source_projection": "data/derived/usdc_irm_sensitivity_projection_2026-04-23.csv"
+  },
+  "outputs": {
+    "implied_usdc_borrow_apr": 0.307315764305349,
+    "scenario_metrics": {
+      "all_users": {
+        "count": 9036,
+        "users_liq_7d": 27,
+        "debt_liq_7d_usd": 8940.927736610001,
+        "users_liq_30d": 51,
+        "debt_liq_30d_usd": 61101518.24927589
+      },
+      "material_users": {
+        "count": 1408,
+        "threshold_usd": 100000.0,
+        "users_liq_7d": 0,
+        "debt_liq_7d_usd": 0.0,
+        "users_liq_30d": 2,
+        "debt_liq_30d_usd": 61061771.58898053
+      },
+      "top10_fastest_material": [
+        {
+          "address": "0xb0f76a4c60c6c993ac30bdda24c5f7f98a03249c",
+          "hf": 1.0075495661014957,
+          "total_debt_usd": 903834.09707368,
+          "usdc_share_for_model": 0.9349367132230616,
+          "days_to_liquidation": 10.7537931182086
+        },
+        {
+          "address": "0x0591926d5d3b9cc48ae6efb8db68025ddc3adfa5",
+          "hf": 1.0124509320377555,
+          "total_debt_usd": 60157937.49190685,
+          "usdc_share_for_model": 0.8445170580210767,
+          "days_to_liquidation": 19.00194177451642
+        },
+        {
+          "address": "0x9e283ba6d80faaf1bee7270e21eee5c375266611",
+          "hf": 1.0240575610617442,
+          "total_debt_usd": 226846.58873221,
+          "usdc_share_for_model": 0.942087995576084,
+          "days_to_liquidation": 33.79673001663982
+        },
+        {
+          "address": "0x8a93aae912e40dad3b64120c74dd27269acc1df7",
+          "hf": 1.0310607285714544,
+          "total_debt_usd": 805889.53894692,
+          "usdc_share_for_model": 0.9516217005771458,
+          "days_to_liquidation": 43.17100337063246
+        },
+        {
+          "address": "0x2304eb247ae2dcf91ba372b458fc7e4ccc55ee42",
+          "hf": 1.032498799065959,
+          "total_debt_usd": 8047529.99841022,
+          "usdc_share_for_model": 0.9940515794436706,
+          "days_to_liquidation": 43.74910927282598
+        },
+        {
+          "address": "0xf2035c797bc9ef9f3396e747e8b73907d420770c",
+          "hf": 1.0310579793449737,
+          "total_debt_usd": 209231.17248524,
+          "usdc_share_for_model": 0.8337964839646771,
+          "days_to_liquidation": 47.34346874725797
+        },
+        {
+          "address": "0x6f10b22517ab7a3f5aa722e62a6917a3a7c2e2b8",
+          "hf": 1.0280142258698626,
+          "total_debt_usd": 1614480.45109709,
+          "usdc_share_for_model": 0.7135422415410356,
+          "days_to_liquidation": 47.47021133292903
+        },
+        {
+          "address": "0xd9154e919707845d2e3a77ae3831bf6bd2f757f8",
+          "hf": 1.0460732572606375,
+          "total_debt_usd": 132755.92828227,
+          "usdc_share_for_model": 0.9792406386823626,
+          "days_to_liquidation": 62.28055400719208
+        },
+        {
+          "address": "0xc0c7a4627fcdd79c6aeb1f408111fb77a2318526",
+          "hf": 1.046754331965502,
+          "total_debt_usd": 9686652.84352384,
+          "usdc_share_for_model": 0.874329791526523,
+          "days_to_liquidation": 68.41568631958738
+        },
+        {
+          "address": "0xc9003eb18755671491d3ce21022d4805921ecf94",
+          "hf": 1.0558600585135924,
+          "total_debt_usd": 147626.84217649,
+          "usdc_share_for_model": 0.9784399494728414,
+          "days_to_liquidation": 75.19635591189794
+        }
+      ]
+    },
+    "projection_csv": "/home/ubuntu/aave-usdc-irm-sensitivity/reports/custom_scenario_projection.csv"
+  }
+}
